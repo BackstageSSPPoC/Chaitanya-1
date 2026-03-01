@@ -1,0 +1,18 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: Chaitanya-1
+  description: Node app that displays time - named Chaitanya-1
+  annotations:
+    github.com/project-slug: BackstageSSPPoC/Chaitanya-1
+    backstage.io/techdocs-ref: dir:.
+    jenkins.io/job-full-name: Backstage_SSP_PoC/Chaitanya-1/main
+    argocd/app-name: chaitanya-1
+    # argocd/instance-name: default
+    backstage.io/kubernetes-id: Chaitanya-1
+    backstage.io/kubernetes-namespace: default
+
+spec:
+  type: service
+  owner: development
+  lifecycle: experimental
